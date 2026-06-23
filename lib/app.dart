@@ -1,5 +1,4 @@
 import 'package:assignment15/massage.dart';
-import 'package:assignment15/travelCardSimple.dart';
 import 'package:flutter/material.dart';
 
 import 'home.dart';
@@ -16,7 +15,7 @@ class MyApp extends StatelessWidget {
         routes: {
           'Home' : (context) => Home(),
           'Massage' : (context) => Massage(),
-          'TravelCardSimple' : (context) => TravelCardSimple(),
+          
 
         }
     );
